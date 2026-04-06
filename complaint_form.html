@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complaint Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="main-bg">
+
+<div class="form-box">
+
+<h2>📡 Network Issue Complaint</h2>
+
+<form class="form-grid">
+
+<input type="text" placeholder="Complaint Title" required>
+
+<select>
+    <option>WiFi Not Working</option>
+    <option>Slow Internet</option>
+    <option>LAN Issue</option>
+</select>
+
+<textarea placeholder="Describe your issue..." required></textarea>
+
+<!-- 🔥 Dynamic Area -->
+
+<select id="zone">
+    <option value="">Select Zone</option>
+    <option value="A">Zone A</option>
+    <option value="B">Zone B</option>
+</select>
+
+<select id="sector">
+    <option value="">Select Sector</option>
+</select>
+
+<select id="spot">
+    <option value="">Select Spot</option>
+</select>
+
+<input type="file">
+
+<button type="submit" class="submit-btn"> Submit Complaint</button>
+
+</form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
